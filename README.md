@@ -22,7 +22,7 @@ A collection of Java assignments, exam exercises, and mini-projects from **CSC10
   - `exam_1/`: `Accumulator.java`, `BeverageSelector.java`, `PrintMessage.java`, `PrintNumber.java`, `TenMaker.java`
   - `Exam2/`: `ArrayKnowledge.java`, `LogicKnowledge.java`, `StringKnowledge.java`
   - `Exam3/`: `Animal.java` hierarchy (`cow.java`, `pig.java`, `sheep.java`) and `Driver.java`
-  - `Exam4/`: `Die.java`, `Player.java`, and `DiceGame.java`
+  - `Exam4/`: `Die.java`(Singular Dice), `Player.java`, and `DiceGame.java`
 
 ## Repository Structure
 
